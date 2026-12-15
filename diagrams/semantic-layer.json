@@ -1,0 +1,17 @@
+{
+  "type": "data-flow",
+  "title": "The company's first semantic layer",
+  "subtitle": "One set of definitions for every line of business",
+  "eyebrow": "",
+  "nodes": [
+    {"id": "src", "label": "Source data", "sub": "scattered, defined differently", "kind": "input", "row": 0, "col": 0},
+    {"id": "defs", "label": "Shared definitions", "sub": "dbt, underwriting first", "row": 0, "col": 1},
+    {"id": "sl", "label": "Semantic layer", "sub": "Databricks", "focal": true, "row": 0, "col": 2},
+    {"id": "rep", "label": "All reporting", "sub": "every line of business", "kind": "external", "row": 0, "col": 3}
+  ],
+  "edges": [
+    ["src", "defs", "raw data", "primary"],
+    ["defs", "sl", "models", "primary"],
+    ["sl", "rep", "same numbers", "primary"]
+  ]
+}

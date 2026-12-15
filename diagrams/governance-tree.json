@@ -1,0 +1,23 @@
+{
+  "type": "tree",
+  "title": "AI governance framework",
+  "subtitle": "Written for the team's AI work, designed to meet OSFI E-23 and ISO/IEC 42001",
+  "eyebrow": "",
+  "root": {
+    "label": "AI governance", "sub": "OSFI E-23, ISO/IEC 42001", "focal": true,
+    "children": [
+      {"label": "Model inventory"},
+      {"label": "Before release", "children": [
+        {"label": "Evaluation pipelines"},
+        {"label": "Bias testing"},
+        {"label": "Training data controls"}
+      ]},
+      {"label": "In production", "children": [
+        {"label": "Guardrails"},
+        {"label": "Human review", "sub": "human in the loop"},
+        {"label": "Response controls"},
+        {"label": "Drift monitoring"}
+      ]}
+    ]
+  }
+}

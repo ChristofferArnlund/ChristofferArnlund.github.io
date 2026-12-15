@@ -1,0 +1,25 @@
+{
+  "type": "architecture",
+  "title": "Underwriting triage agent",
+  "subtitle": "The company's first AI used in frontline underwriting decisions",
+  "eyebrow": "",
+  "motion": "trace",
+  "nodes": [
+    {"id": "gw", "label": "Guidewire", "sub": "insurance platform", "kind": "external", "row": 0, "col": 0},
+    {"id": "uw", "label": "Underwriter", "sub": "quotes in minutes", "kind": "external", "row": 1, "col": 0},
+    {"id": "mw", "label": "API middleware", "sub": "AKS", "row": 0, "col": 1},
+    {"id": "ag", "label": "Triage agent", "sub": "LangGraph, Model Serving", "focal": true, "row": 0, "col": 2},
+    {"id": "ml", "label": "MLflow", "sub": "traces, LLM judges", "kind": "store", "row": 1, "col": 2},
+    {"id": "vs", "label": "Vector search", "sub": "SIC codes", "kind": "store", "row": 0, "col": 3},
+    {"id": "man", "label": "Underwriting manual", "sub": "RAG, decision trees", "kind": "store", "row": 1, "col": 3}
+  ],
+  "edges": [
+    ["gw", "mw", "submission", "primary"],
+    ["mw", "ag", "request", "primary"],
+    ["ag", "vs", "classify"],
+    ["ag", "man", "retrieve"],
+    ["ag", "ml", "trace", "async"],
+    {"from": "mw", "to": "gw", "label": "write back", "kind": "return"},
+    ["gw", "uw", "triaged", "primary"]
+  ]
+}

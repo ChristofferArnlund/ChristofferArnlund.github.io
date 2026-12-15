@@ -1,0 +1,16 @@
+{
+  "type": "loop",
+  "title": "The AI SDK lifecycle",
+  "subtitle": "One SDK under every AI project on the team",
+  "eyebrow": "",
+  "center": "AI SDK",
+  "centerSub": "3 use cases in production",
+  "steps": [
+    {"label": "Build", "sub": "base classes, patterns"},
+    {"label": "Evaluate", "sub": "test sets, LLM judges", "focal": true},
+    {"label": "Optimize", "sub": "GEPA prompts"},
+    {"label": "Select", "sub": "Pareto: quality vs cost"},
+    {"label": "Ship", "sub": "regression tests, builds"},
+    {"label": "Observe", "sub": "MLflow tracing"}
+  ]
+}

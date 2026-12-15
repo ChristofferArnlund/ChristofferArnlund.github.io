@@ -1,0 +1,28 @@
+{
+  "type": "sequence",
+  "title": "One submission, step by step",
+  "subtitle": "What the triage agent does between Guidewire and the underwriter",
+  "eyebrow": "",
+  "numbered": true,
+  "participants": [
+    {"id": "gw", "label": "Guidewire", "kind": "external"},
+    {"id": "mw", "label": "API middleware", "sub": "AKS"},
+    {"id": "ag", "label": "Triage agent", "sub": "LangGraph", "focal": true},
+    {"id": "vs", "label": "Vector search", "sub": "SIC codes", "kind": "store"},
+    {"id": "man", "label": "Underwriting manual", "sub": "RAG", "kind": "store"},
+    {"id": "ml", "label": "MLflow", "sub": "tracing", "kind": "store"}
+  ],
+  "messages": [
+    ["gw", "mw", "New submission"],
+    ["mw", "ag", "Triage request", "primary"],
+    ["ag", "ag", "Parse and summarize"],
+    ["ag", "vs", "Classify SIC code"],
+    ["vs", "ag", "SIC match", "reply"],
+    ["ag", "man", "Retrieve rules"],
+    ["man", "ag", "Manual, decision trees", "reply"],
+    ["ag", "ag", "Triage decision", "primary"],
+    ["ag", "ml", "Trace the run", "async"],
+    ["ag", "mw", "Summary and decision", "reply"],
+    ["mw", "gw", "Write back", "reply"]
+  ]
+}

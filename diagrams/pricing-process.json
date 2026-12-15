@@ -1,0 +1,13 @@
+{
+  "type": "process",
+  "title": "The pricing rebuild",
+  "subtitle": "Actuarial and underwriting, together across every main line",
+  "eyebrow": "",
+  "steps": [
+    {"label":"Share research","sub":"actuarial, underwriting"},
+    {"label":"Outside review","sub":"consultants"},
+    {"label":"Build datasets","sub":"years to daily","focal":true},
+    {"label":"Run challengers","sub":"new models and AI"},
+    {"label":"Rebuild pricing","sub":"~1 pt combined ratio"}
+  ]
+}

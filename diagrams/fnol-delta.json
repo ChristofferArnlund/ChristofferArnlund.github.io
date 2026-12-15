@@ -1,0 +1,18 @@
+{
+  "type": "architecture-delta",
+  "title": "Claims intake, before and after",
+  "subtitle": "The company's first claims AI replaced a fully manual intake",
+  "eyebrow": "",
+  "nodes": [
+    {"id": "rep", "label": "Loss report", "sub": "first notice of loss", "kind": "input", "row": 0, "col": 0},
+    {"id": "fnol", "label": "FNOL system", "sub": "extracts claim details", "change": "added", "focal": true, "row": 0, "col": 1},
+    {"id": "hand", "label": "Manual intake", "sub": "read, keyed, routed by hand", "change": "removed", "row": 1, "col": 1},
+    {"id": "q", "label": "Claims queue", "sub": "the right queue", "kind": "external", "row": 0, "col": 2}
+  ],
+  "edges": [
+    {"from": "rep", "to": "fnol", "label": "report", "kind": "primary", "change": "added"},
+    {"from": "fnol", "to": "q", "label": "routed claim", "kind": "primary", "change": "added"},
+    {"from": "rep", "to": "hand", "change": "removed"},
+    {"from": "hand", "to": "q", "change": "removed"}
+  ]
+}

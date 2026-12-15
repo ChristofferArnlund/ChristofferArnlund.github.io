@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Christoffer Arnlund: AI engineering and data science leader</title>
+  <meta name="description" content="AI engineering and data science leader in P&amp;C insurance, Toronto. I’ve delivered an insurer’s first production AI in underwriting and in claims.">
+  <meta name="theme-color" content="#0A1C26">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Christoffer Arnlund: AI engineering and data science leader">
+  <meta property="og:description" content="I’ve delivered an insurer’s first production AI in underwriting and in claims. Animated breakdowns of the AI systems behind the work.">
+  <meta property="og:image" content="https://christofferarnlund.github.io/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Christoffer Arnlund. I’ve delivered an insurer’s first production AI in underwriting and in claims.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/krona-one-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/familjen-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script defer src="assets/js/site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <a class="mark" href="#top" aria-label="Christoffer Arnlund, back to top">CA</a>
+    <nav aria-label="Sections">
+      <a href="#breakdowns">Breakdowns</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="name">
+      <canvas class="field" aria-hidden="true"></canvas>
+      <div class="hero-text">
+        <h1 id="name" class="name">Christoffer Arnlund</h1>
+        <p class="role">AI engineering and data science leader in P&amp;C insurance, Toronto. <span class="years">Over a decade in ML and AI, since 2014.</span></p>
+        <p class="statement">I’ve delivered an insurer’s first production AI in underwriting and in claims.</p>
+        <p class="lede">The underwriting agent triages 200+ submissions a day, so underwriters quote in minutes instead of hours. The claims system automates intake for 20K claims a year at 95% field accuracy.</p>
+        <p class="actions">
+          <a class="button primary" href="#breakdowns">See how the systems work</a>
+          <a class="button" href="https://linkedin.com/in/arnlund" rel="me noopener" target="_blank">Connect on LinkedIn</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="built" id="built" aria-labelledby="built-title">
+      <div class="section-head">
+        <h2 id="built-title">What I’ve built</h2>
+        <p>The systems a company didn’t have, and the teams that run them.</p>
+      </div>
+      <div class="ledger">
+        <div class="ledger-col systems">
+          <h3 class="ledger-head"><span class="key" aria-hidden="true"></span>Systems</h3>
+          <dl>
+            <div class="row"><dt>200+</dt><dd>submissions a day triaged by the company’s first frontline underwriting AI. Underwriters quote in minutes instead of hours.</dd></div>
+            <div class="row"><dt>20K</dt><dd>claims a year through the company’s first claims AI, at 95% field accuracy. Expected benefit about $500K a year.</dd></div>
+            <div class="row"><dt>~1 pt</dt><dd>of combined ratio, roughly $8M a year, from a pricing rebuild across all main coverages and lines.</dd></div>
+            <div class="row"><dt>$5M</dt><dd>in year one from a Risk Sharing Pool strategy I redesigned with distributional modeling.</dd></div>
+            <div class="row"><dt>€200M</dt><dd>AI call-center transformation that IBM won on my prototype and pitch.</dd></div>
+          </dl>
+        </div>
+        <div class="ledger-col teams">
+          <h3 class="ledger-head"><span class="key" aria-hidden="true"></span>Teams</h3>
+          <dl>
+            <div class="row"><dt>10</dt><dd>AI engineers and data scientists, all hired since I rebuilt the AI team in 2024. Two pods, each with a lead.</dd></div>
+            <div class="row"><dt>7</dt><dd>analytics engineers in the team I founded and hired in 2022 to build the company’s first semantic layer.</dd></div>
+            <div class="row"><dt>0</dt><dd>voluntary departures from either team.</dd></div>
+            <div class="row"><dt>2</dt><dd>people promoted, and an intern converted to full time.</dd></div>
+            <div class="row"><dt>7 to 2</dt><dd>people on manual triage after the underwriting AI went live. The other 5 moved to larger, specialized market roles.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="breakdowns" id="breakdowns" aria-labelledby="breakdowns-title">
+      <div class="section-head">
+        <h2 id="breakdowns-title">How the systems work</h2>
+        <p>Pick a system. Each diagram draws itself; hover or click any part to trace it.</p>
+      </div>
+
+      <div class="viewer">
+        <div class="picker" role="tablist" aria-label="Systems" aria-orientation="vertical">
+          <button role="tab" id="tab-triage-system" aria-controls="panel" aria-selected="true" data-diagram="triage-system" data-text="text-triage-system">
+            <span class="pick-title">Underwriting triage agent</span>
+            <span class="pick-sub">The system</span>
+          </button>
+          <button role="tab" id="tab-triage-sequence" aria-controls="panel" aria-selected="false" tabindex="-1" data-diagram="triage-sequence" data-text="text-triage-sequence">
+            <span class="pick-title">One submission, step by step</span>
+            <span class="pick-sub">Inside the agent</span>
+          </button>
+          <button role="tab" id="tab-fnol-delta" aria-controls="panel" aria-selected="false" tabindex="-1" data-diagram="fnol-delta" data-text="text-fnol-delta">
+            <span class="pick-title">Claims intake</span>
+            <span class="pick-sub">Before and after the FNOL system</span>
+          </button>
+          <button role="tab" id="tab-sdk-loop" aria-controls="panel" aria-selected="false" tabindex="-1" data-diagram="sdk-loop" data-text="text-sdk-loop">
+            <span class="pick-title">AI SDK</span>
+            <span class="pick-sub">The lifecycle every project runs on</span>
+          </button>
+          <button role="tab" id="tab-governance-tree" aria-controls="panel" aria-selected="false" tabindex="-1" data-diagram="governance-tree" data-text="text-governance-tree">
+            <span class="pick-title">AI governance</span>
+            <span class="pick-sub">OSFI E-23 and ISO/IEC 42001</span>
+          </button>
+          <button role="tab" id="tab-semantic-layer" aria-controls="panel" aria-selected="false" tabindex="-1" data-diagram="semantic-layer" data-text="text-semantic-layer">
+            <span class="pick-title">Semantic layer</span>
+            <span class="pick-sub">One set of numbers</span>
+          </button>
+          <button role="tab" id="tab-pricing-process" aria-controls="panel" aria-selected="false" tabindex="-1" data-diagram="pricing-process" data-text="text-pricing-process">
+            <span class="pick-title">Pricing rebuild</span>
+            <span class="pick-sub">Actuarial and underwriting, together</span>
+          </button>
+        </div>
+
+        <div class="stage" id="panel" role="tabpanel" aria-labelledby="tab-triage-system" tabindex="0">
+          <div class="frame">
+            <iframe id="diagram" title="Diagram: underwriting triage agent architecture" src="diagrams/triage-system.html?embed=1&amp;theme=dark" loading="lazy"></iframe>
+          </div>
+          <p class="swipe-note">Swipe sideways to see the whole diagram.</p>
+          <p class="frame-tools"><a id="diagram-full" href="diagrams/triage-system.html?theme=dark" target="_blank" rel="noopener">Open the full diagram</a> <span class="tool-note">with step-through, path tracing and export</span></p>
+
+          <article class="story" id="text-triage-system">
+            <h3>Underwriting triage agent</h3>
+            <div class="story-grid">
+              <div><h4>My part</h4><p>Submissions were read and keyed by hand, so they reached underwriters hours or days later. I saw it up close in commercial underwriting, built the first version, won over commercial leadership and then the executive team, and took it to production in under a year.</p></div>
+              <div><h4>How it works</h4><p>Guidewire passes each submission through API middleware on AKS to a LangGraph agentic workflow on Databricks Model Serving. The agent reads and summarizes the submission, classifies the SIC code with vector search, and applies the underwriting manual and decision trees through RAG. Every run is traced in MLflow.</p></div>
+              <div><h4>Result</h4><p>200+ submissions triaged a day. Underwriters quote in minutes instead of hours. Manual triage went from 7 people to 2; the other 5 moved to larger, specialized market roles.</p></div>
+              <div><h4>Why an agent</h4><p>Earlier, I built a rule-based triage and pricing engine alone, on Kafka and Kubernetes. That taught me where rules break: unstructured, inconsistent broker submissions. The rules still live on, as the decision trees the agent applies.</p></div>
+            </div>
+          </article>
+
+          <article class="story" id="text-triage-sequence" hidden>
+            <h3>One submission, step by step</h3>
+            <div class="story-grid">
+              <div class="wide"><h4>How it works</h4>
+                <ol class="steps">
+                  <li><span class="step-n">1–2</span>A new submission arrives in Guidewire and the middleware hands it to the agent.</li>
+                  <li><span class="step-n">3</span>The agent parses the submission and summarizes it for the underwriter.</li>
+                  <li><span class="step-n">4–5</span>Vector search classifies the SIC code.</li>
+                  <li><span class="step-n">6–7</span>RAG retrieves the parts of the underwriting manual and the decision trees that apply.</li>
+                  <li><span class="step-n">8</span>The agent reaches a triage decision.</li>
+                  <li><span class="step-n">9</span>The run is traced in MLflow.</li>
+                  <li><span class="step-n">10–11</span>The summary and decision are written back to Guidewire.</li>
+                </ol>
+              </div>
+              <div><h4>Before release</h4><p>Every change is evaluated on collected test sets and with LLM judges, and gated by regression tests in the team’s AI SDK.</p></div>
+            </div>
+          </article>
+
+          <article class="story" id="text-fnol-delta" hidden>
+            <h3>Claims intake</h3>
+            <div class="story-grid">
+              <div><h4>My part</h4><p>I led the in-house team that built the company’s first claims AI and set its architecture.</p></div>
+              <div><h4>How it works</h4><p>Before, every loss report was read, keyed and routed by hand. The FNOL (first notice of loss) system extracts the claim details from each incoming report and routes the claim to the right queue.</p></div>
+              <div><h4>Result</h4><p>20K claims a year at 95% field accuracy, measured on collected test sets and then in production. Expected benefit about $500K a year.</p></div>
+            </div>
+          </article>
+
+          <article class="story" id="text-sdk-loop" hidden>
+            <h3>AI SDK</h3>
+            <div class="story-grid">
+              <div><h4>My part</h4><p>I built the SDK the team uses on every AI project. It became the base of the company’s AI platform.</p></div>
+              <div><h4>How it works</h4><p>Base classes and patterns to build with. Evaluation on test sets and with LLM judges. GEPA prompt optimization. Pareto-frontier analysis to pick the cheapest model and prompt that meets the quality bar. Regression tests and automated builds to ship, and MLflow tracing to watch it run.</p></div>
+              <div><h4>Result</h4><p>3 use cases in production run on it.</p></div>
+            </div>
+          </article>
+
+          <article class="story" id="text-governance-tree" hidden>
+            <h3>AI governance</h3>
+            <div class="story-grid">
+              <div><h4>My part</h4><p>I wrote the AI governance framework for the team’s AI work, designed to meet OSFI E-23, OSFI’s model risk management guideline, and ISO/IEC 42001, the AI management system standard.</p></div>
+              <div><h4>What it covers</h4><p>Model inventory. Evaluation pipelines and bias testing. Controls on training data and on responses. Guardrails and human-in-the-loop review. Monitoring and drift detection in production.</p></div>
+              <div><h4>Why it exists</h4><p>New AI initiatives needed clear answers about what to check, before release and after.</p></div>
+            </div>
+          </article>
+
+          <article class="story" id="text-semantic-layer" hidden>
+            <h3>Semantic layer</h3>
+            <div class="story-grid">
+              <div><h4>My part</h4><p>I proposed the company’s first semantic layer, then founded and hired the analytics engineering team of 7 to build it. I got underwriting to agree on definitions first, then took it to the C-suite and brought in every line of business.</p></div>
+              <div><h4>How it works</h4><p>Data was scattered, and departments defined the same numbers differently. The shared definitions are built in dbt on Databricks, an early pairing at the time, and designed so a small team can maintain them.</p></div>
+              <div><h4>Result</h4><p>It feeds all of the company’s reporting and analytics.</p></div>
+            </div>
+          </article>
+
+          <article class="story" id="text-pricing-process" hidden>
+            <h3>Pricing rebuild</h3>
+            <div class="story-grid">
+              <div><h4>My part</h4><p>I drove the rebuild of pricing across all main coverages and lines of business. Actuarial and underwriting were skeptical at first, so I showed them the research and brought in independent consultants to review it.</p></div>
+              <div><h4>How it works</h4><p>Reusable datasets cut model refreshes from years to daily runs, with challenger models. New models and AI came in across every main line.</p></div>
+              <div><h4>Result</h4><p>Combined ratio improved by about 1 point, roughly $8M a year.</p></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="leadership" id="leadership" aria-labelledby="leadership-title">
+      <div class="section-head">
+        <h2 id="leadership-title">How I lead</h2>
+      </div>
+      <div class="principles">
+        <div class="principle">
+          <h3>Build AI into the work</h3>
+          <p>At IBM I saw that AI pays off only when it is built into how people work and the process around it. When the underwriting AI took over the reading and keying, 5 of the 7 people on triage moved to work that needs judgment. I also lead AI education for Enterprise Data &amp; Analytics, with hands-on workshops.</p>
+        </div>
+        <div class="principle">
+          <h3>Hire owners</h3>
+          <p>I’ve built two teams from zero: 7 analytics engineers, then 10 AI engineers and data scientists. Each engineer or pod owns its use cases from idea to production. No one has left either team by choice.</p>
+        </div>
+        <div class="principle">
+          <h3>Stay hands-on</h3>
+          <p>I still write code, design the architecture and review all of the team’s code. I set the team’s CI/CD, testing and MLOps standards.</p>
+        </div>
+        <div class="principle">
+          <h3>Rank by value</h3>
+          <p>I own an AI roadmap of about 20 initiatives across underwriting, pricing, claims and planning, ranked by business value against a target of returning 10x the team’s cost each year.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience" id="experience" aria-labelledby="experience-title">
+      <div class="section-head">
+        <h2 id="experience-title">Experience</h2>
+      </div>
+
+      <div class="timeline-frame">
+        <iframe class="timeline" title="Career timeline: IBM from 2017, Gore Mutual from 2020, Lead Data Scientist 2021, Manager 2022, AI team rebuilt 2024" data-src="diagrams/career-timeline.html?embed=1&amp;theme=dark" loading="lazy"></iframe>
+      </div>
+
+      <div class="job">
+        <div class="job-when">2020 – Present</div>
+        <div class="job-body">
+          <h3 class="company">Gore Mutual Insurance <span class="place">Toronto</span></h3>
+
+          <div class="role-line"><h4>Data Science &amp; AI Manager</h4><span class="when">2022 – Present</span></div>
+          <p class="scope">Lead 10 AI engineers and data scientists in two pods, each with a lead. Report to the VP of Data &amp; Analytics; present to the senior leadership team.</p>
+
+          <h5 class="group team">Team and strategy</h5>
+          <ul>
+            <li>Rebuilt the AI team in 2024 and hired all 10; promoted 2, converted an intern, no voluntary departures.</li>
+            <li>Own the AI roadmap of ~20 initiatives, ranked by business value against a 10x return target.</li>
+          </ul>
+
+          <h5 class="group system">Production AI</h5>
+          <ul>
+            <li>Built Gore’s first frontline underwriting AI, which triages 200+ submissions a day and cut manual triage from 7 people to 2; the rest moved to specialized market roles. Underwriters quote in minutes instead of hours. Won executive sponsorship and took it from concept to production in under a year.</li>
+            <li>Designed the agent as a LangGraph agentic workflow on Databricks Model Serving: vector search classifies SIC codes, RAG applies the underwriting manual, and API middleware on AKS connects it to Guidewire.</li>
+            <li>Delivered Gore’s first claims AI: an FNOL system that automated intake of 20K claims a year at 95% field accuracy (expected benefit ~$500K a year). Led the in-house team and set its architecture.</li>
+            <li>Built the AI SDK (3 use cases live) and wrote the AI governance framework for OSFI E-23 and ISO/IEC 42001.</li>
+          </ul>
+
+          <h5 class="group system">Analytics engineering, pricing and reinsurance</h5>
+          <ul>
+            <li>Proposed Gore’s first semantic layer, then founded and hired the analytics engineering team (7 engineers, 2022–2024) to build it on Databricks and dbt; with C-suite backing, every line of business now reports from it.</li>
+            <li>Cut the combined ratio by ~1 point (~$8M a year): drove the rebuild of pricing with actuarial and underwriting across all main coverages and lines, adding new models and AI.</li>
+            <li>Delivered $5M in year one by redesigning the Risk Sharing Pool strategy with distributional modeling.</li>
+          </ul>
+
+          <div class="role-line"><h4>Lead Data Scientist</h4><span class="when">2021 – 2022</span></div>
+          <ul>
+            <li>Built the forecasts behind Gore’s first business-planning dashboard, reviewed by the CEO for 5 years. Also built daily insight dashboards and modeled churn, loss ratio, flood catastrophe risk and large losses in claims.</li>
+            <li>As sole engineer, built a rule-based SME triage and pricing engine on Kafka and Kubernetes.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="job-when">2017 – 2020</div>
+        <div class="job-body">
+          <h3 class="company">IBM</h3>
+          <div class="role-line"><h4>Data Scientist Consultant</h4><span class="when">2017 – 2020</span></div>
+          <ul>
+            <li>Built the prototype and pitch that won IBM a €200M AI call-center transformation.</li>
+            <li>Developed streaming ML pipelines on tens of thousands of sensors that flagged failures 10+ minutes ahead.</li>
+            <li>Worked across the full stack in Node.js and Angular: built a power-generation client’s alerting dashboard end to end, and the forms for a healthcare application with 50K user accounts.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="background" aria-label="Education and toolkit">
+      <div class="education">
+        <h2>Education</h2>
+        <ul class="schools">
+          <li><span class="school"><strong>Lund University</strong>, Sweden</span><span class="when">2014 – 2019</span><span class="what">M.Sc. Computer Science and Engineering</span></li>
+          <li><span class="school"><strong>University of Waterloo</strong>, Canada</span><span class="when">2016</span><span class="what">Exchange student</span></li>
+          <li><span class="school"><strong>Tohoku University</strong>, Japan</span><span class="when">2019</span><span class="what">Exchange student</span></li>
+        </ul>
+        <p class="thesis">Thesis: <cite>Optimizing Dynamic Boltzmann Machines with Quantum Sampling</cite> (Python, Numba)</p>
+      </div>
+      <div class="toolkit">
+        <h2>Toolkit</h2>
+        <dl>
+          <div><dt>AI</dt><dd>LangGraph, DSPy, GEPA, RAG, vector search, LLM-as-judge; agentic coding with Claude Code</dd></div>
+          <div><dt>Engineering</dt><dd>Python, C++, SQL, PySpark; Kafka, Docker, Kubernetes; Guidewire APIs; CI/CD, MLOps</dd></div>
+          <div><dt>Platforms</dt><dd>Databricks (Model Serving, Vector Search), MLflow, dbt, DataRobot, Azure, AWS, Next.js</dd></div>
+          <div><dt>Languages</dt><dd>English, Swedish, Portuguese</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Building something a company doesn’t have yet?</h2>
+      <p>LinkedIn is the best way to reach me.</p>
+      <p class="actions"><a class="button primary" href="https://linkedin.com/in/arnlund" rel="me noopener" target="_blank">Message me on LinkedIn</a></p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>© 2026 Christoffer Arnlund. Diagrams made with <a href="https://github.com/Aryanutkarsh/seecode" rel="noopener" target="_blank">SeeCode</a>.</p>
+  </footer>
+</body>
+</html>

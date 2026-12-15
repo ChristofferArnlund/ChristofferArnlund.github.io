@@ -1,0 +1,16 @@
+{
+  "type": "timeline",
+  "title": "Career",
+  "eyebrow": "",
+  "events": [
+    {"date": "2017", "label": "IBM", "sub": "data scientist consultant"},
+    {"date": "2020", "label": "Gore Mutual", "sub": "joined"},
+    {"date": "2021", "label": "Lead Data Scientist"},
+    {"date": "2022", "label": "Manager", "sub": "founded analytics engineering"},
+    {"date": "2024", "label": "AI team rebuilt", "sub": "hired all 10", "focal": true}
+  ],
+  "periods": [
+    {"from": "2017", "to": "2020", "label": "IBM"},
+    {"from": "2020", "to": "2026", "label": "Gore Mutual", "focal": true}
+  ]
+}

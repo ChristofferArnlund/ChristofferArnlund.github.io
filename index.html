@@ -28,9 +28,9 @@
   <header class="top">
     <a class="mark" href="#top" aria-label="Christoffer Arnlund, back to top">CA</a>
     <nav aria-label="Sections">
-      <a href="#breakdowns">Breakdowns</a>
-      <a href="#leadership">Leadership</a>
       <a href="#experience">Experience</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#breakdowns">Breakdowns</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -75,6 +75,90 @@
             <div class="row"><dt>2</dt><dd>people promoted, and an intern converted to full time.</dd></div>
             <div class="row"><dt>7 to 2</dt><dd>people on manual triage after the underwriting AI went live. The other 5 moved to larger, specialized market roles.</dd></div>
           </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience" id="experience" aria-labelledby="experience-title">
+      <div class="section-head">
+        <h2 id="experience-title">Experience</h2>
+      </div>
+
+      <div class="timeline-frame">
+        <iframe class="timeline" title="Career timeline: IBM from 2017, Gore Mutual from 2020, Lead Data Scientist 2021, Manager 2022, AI team rebuilt 2024" data-src="diagrams/career-timeline.html?embed=1&amp;theme=dark" loading="lazy"></iframe>
+      </div>
+
+      <div class="job">
+        <div class="job-when">2020 – Present</div>
+        <div class="job-body">
+          <h3 class="company">Gore Mutual Insurance <span class="place">Toronto</span></h3>
+
+          <div class="role-line"><h4>Data Science &amp; AI Manager</h4><span class="when">2022 – Present</span></div>
+          <p class="scope">Lead 10 AI engineers and data scientists in two pods, each with a lead. Report to the VP of Data &amp; Analytics; present to the senior leadership team.</p>
+
+          <h5 class="group team">Team and strategy</h5>
+          <ul>
+            <li>Rebuilt the AI team in 2024 and hired all 10; promoted 2, converted an intern, no voluntary departures.</li>
+            <li>Own the AI roadmap of ~20 initiatives, ranked by business value against a 10x return target.</li>
+          </ul>
+
+          <h5 class="group system">Production AI</h5>
+          <ul>
+            <li>Built Gore’s first frontline underwriting AI, which triages 200+ submissions a day and cut manual triage from 7 people to 2; the rest moved to specialized market roles. Underwriters quote in minutes instead of hours. Won executive sponsorship and took it from concept to production in under a year.</li>
+            <li>Designed the agent as a LangGraph agentic workflow on Databricks Model Serving: vector search classifies SIC codes, RAG applies the underwriting manual, and API middleware on AKS connects it to Guidewire.</li>
+            <li>Delivered Gore’s first claims AI: an FNOL system that automated intake of 20K claims a year at 95% field accuracy (expected benefit ~$500K a year). Led the in-house team and set its architecture.</li>
+            <li>Built the AI SDK (3 use cases live) and wrote the AI governance framework for OSFI E-23 and ISO/IEC 42001.</li>
+          </ul>
+
+          <h5 class="group system">Analytics engineering, pricing and reinsurance</h5>
+          <ul>
+            <li>Proposed Gore’s first semantic layer, then founded and hired the analytics engineering team (7 engineers, 2022–2024) to build it on Databricks and dbt; with C-suite backing, every line of business now reports from it.</li>
+            <li>Cut the combined ratio by ~1 point (~$8M a year): drove the rebuild of pricing with actuarial and underwriting across all main coverages and lines, adding new models and AI.</li>
+            <li>Delivered $5M in year one by redesigning the Risk Sharing Pool strategy with distributional modeling.</li>
+          </ul>
+
+          <div class="role-line"><h4>Lead Data Scientist</h4><span class="when">2021 – 2022</span></div>
+          <ul>
+            <li>Built the forecasts behind Gore’s first business-planning dashboard, reviewed by the CEO for 5 years. Also built daily insight dashboards and modeled churn, loss ratio, flood catastrophe risk and large losses in claims.</li>
+            <li>As sole engineer, built a rule-based SME triage and pricing engine on Kafka and Kubernetes.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="job-when">2017 – 2020</div>
+        <div class="job-body">
+          <h3 class="company">IBM</h3>
+          <div class="role-line"><h4>Data Scientist Consultant</h4><span class="when">2017 – 2020</span></div>
+          <ul>
+            <li>Built the prototype and pitch that won IBM a €200M AI call-center transformation.</li>
+            <li>Developed streaming ML pipelines on tens of thousands of sensors that flagged failures 10+ minutes ahead.</li>
+            <li>Worked across the full stack in Node.js and Angular: built a power-generation client’s alerting dashboard end to end, and the forms for a healthcare application with 50K user accounts.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="leadership" id="leadership" aria-labelledby="leadership-title">
+      <div class="section-head">
+        <h2 id="leadership-title">How I lead</h2>
+      </div>
+      <div class="principles">
+        <div class="principle">
+          <h3>Build AI into the work</h3>
+          <p>At IBM I saw that AI pays off only when it is built into how people work and the process around it. When the underwriting AI took over the reading and keying, 5 of the 7 people on triage moved to work that needs judgment. I also lead AI education for Enterprise Data &amp; Analytics, with hands-on workshops.</p>
+        </div>
+        <div class="principle">
+          <h3>Hire owners</h3>
+          <p>I’ve built two teams from zero: 7 analytics engineers, then 10 AI engineers and data scientists. Each engineer or pod owns its use cases from idea to production. No one has left either team by choice.</p>
+        </div>
+        <div class="principle">
+          <h3>Stay hands-on</h3>
+          <p>I still write code, design the architecture and review all of the team’s code. I set the team’s CI/CD, testing and MLOps standards.</p>
+        </div>
+        <div class="principle">
+          <h3>Rank by value</h3>
+          <p>I own an AI roadmap of about 20 initiatives across underwriting, pricing, claims and planning, ranked by business value against a target of returning 10x the team’s cost each year.</p>
         </div>
       </div>
     </section>
@@ -196,90 +280,6 @@
               <div><h4>Result</h4><p>Combined ratio improved by about 1 point, roughly $8M a year.</p></div>
             </div>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="leadership" id="leadership" aria-labelledby="leadership-title">
-      <div class="section-head">
-        <h2 id="leadership-title">How I lead</h2>
-      </div>
-      <div class="principles">
-        <div class="principle">
-          <h3>Build AI into the work</h3>
-          <p>At IBM I saw that AI pays off only when it is built into how people work and the process around it. When the underwriting AI took over the reading and keying, 5 of the 7 people on triage moved to work that needs judgment. I also lead AI education for Enterprise Data &amp; Analytics, with hands-on workshops.</p>
-        </div>
-        <div class="principle">
-          <h3>Hire owners</h3>
-          <p>I’ve built two teams from zero: 7 analytics engineers, then 10 AI engineers and data scientists. Each engineer or pod owns its use cases from idea to production. No one has left either team by choice.</p>
-        </div>
-        <div class="principle">
-          <h3>Stay hands-on</h3>
-          <p>I still write code, design the architecture and review all of the team’s code. I set the team’s CI/CD, testing and MLOps standards.</p>
-        </div>
-        <div class="principle">
-          <h3>Rank by value</h3>
-          <p>I own an AI roadmap of about 20 initiatives across underwriting, pricing, claims and planning, ranked by business value against a target of returning 10x the team’s cost each year.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="experience" id="experience" aria-labelledby="experience-title">
-      <div class="section-head">
-        <h2 id="experience-title">Experience</h2>
-      </div>
-
-      <div class="timeline-frame">
-        <iframe class="timeline" title="Career timeline: IBM from 2017, Gore Mutual from 2020, Lead Data Scientist 2021, Manager 2022, AI team rebuilt 2024" data-src="diagrams/career-timeline.html?embed=1&amp;theme=dark" loading="lazy"></iframe>
-      </div>
-
-      <div class="job">
-        <div class="job-when">2020 – Present</div>
-        <div class="job-body">
-          <h3 class="company">Gore Mutual Insurance <span class="place">Toronto</span></h3>
-
-          <div class="role-line"><h4>Data Science &amp; AI Manager</h4><span class="when">2022 – Present</span></div>
-          <p class="scope">Lead 10 AI engineers and data scientists in two pods, each with a lead. Report to the VP of Data &amp; Analytics; present to the senior leadership team.</p>
-
-          <h5 class="group team">Team and strategy</h5>
-          <ul>
-            <li>Rebuilt the AI team in 2024 and hired all 10; promoted 2, converted an intern, no voluntary departures.</li>
-            <li>Own the AI roadmap of ~20 initiatives, ranked by business value against a 10x return target.</li>
-          </ul>
-
-          <h5 class="group system">Production AI</h5>
-          <ul>
-            <li>Built Gore’s first frontline underwriting AI, which triages 200+ submissions a day and cut manual triage from 7 people to 2; the rest moved to specialized market roles. Underwriters quote in minutes instead of hours. Won executive sponsorship and took it from concept to production in under a year.</li>
-            <li>Designed the agent as a LangGraph agentic workflow on Databricks Model Serving: vector search classifies SIC codes, RAG applies the underwriting manual, and API middleware on AKS connects it to Guidewire.</li>
-            <li>Delivered Gore’s first claims AI: an FNOL system that automated intake of 20K claims a year at 95% field accuracy (expected benefit ~$500K a year). Led the in-house team and set its architecture.</li>
-            <li>Built the AI SDK (3 use cases live) and wrote the AI governance framework for OSFI E-23 and ISO/IEC 42001.</li>
-          </ul>
-
-          <h5 class="group system">Analytics engineering, pricing and reinsurance</h5>
-          <ul>
-            <li>Proposed Gore’s first semantic layer, then founded and hired the analytics engineering team (7 engineers, 2022–2024) to build it on Databricks and dbt; with C-suite backing, every line of business now reports from it.</li>
-            <li>Cut the combined ratio by ~1 point (~$8M a year): drove the rebuild of pricing with actuarial and underwriting across all main coverages and lines, adding new models and AI.</li>
-            <li>Delivered $5M in year one by redesigning the Risk Sharing Pool strategy with distributional modeling.</li>
-          </ul>
-
-          <div class="role-line"><h4>Lead Data Scientist</h4><span class="when">2021 – 2022</span></div>
-          <ul>
-            <li>Built the forecasts behind Gore’s first business-planning dashboard, reviewed by the CEO for 5 years. Also built daily insight dashboards and modeled churn, loss ratio, flood catastrophe risk and large losses in claims.</li>
-            <li>As sole engineer, built a rule-based SME triage and pricing engine on Kafka and Kubernetes.</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="job">
-        <div class="job-when">2017 – 2020</div>
-        <div class="job-body">
-          <h3 class="company">IBM</h3>
-          <div class="role-line"><h4>Data Scientist Consultant</h4><span class="when">2017 – 2020</span></div>
-          <ul>
-            <li>Built the prototype and pitch that won IBM a €200M AI call-center transformation.</li>
-            <li>Developed streaming ML pipelines on tens of thousands of sensors that flagged failures 10+ minutes ahead.</li>
-            <li>Worked across the full stack in Node.js and Angular: built a power-generation client’s alerting dashboard end to end, and the forms for a healthcare application with 50K user accounts.</li>
-          </ul>
         </div>
       </div>
     </section>

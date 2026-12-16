@@ -21,10 +21,28 @@
       if (!doc.getElementById('site-fit')) {
         const style = doc.createElement('style');
         style.id = 'site-fit';
-        style.textContent = 'body.sc-embed .sc-stage > .sc-svg{max-height:none}';
+        style.textContent = 'body.sc-embed .sc-stage > .sc-svg{max-height:none}html{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch}body.sc-embed .sc-stage{touch-action:pan-x pan-y}';
         doc.head.appendChild(style);
       }
-      const fit = () => { frame.style.height = Math.max(min, Math.ceil(doc.body.scrollHeight)) + 'px'; };
+      // On a narrow screen a wide diagram keeps a readable width and scrolls
+      // sideways inside the frame itself. SeeCode turns touch scrolling off
+      // on its stage (touch-action: none, for its own pan and zoom), so the
+      // style above turns it back on; the full diagram page keeps pan and zoom.
+      const svg = doc.querySelector('.sc-svg');
+      const vb = svg && svg.viewBox && svg.viewBox.baseVal;
+      const wide = (vb && vb.width) ? Math.min(1000, Math.round(vb.width * 0.75)) : 0;
+      const stage = doc.querySelector('.sc-stage');
+      const fit = () => {
+        if (stage) stage.style.minWidth = (wide > frame.clientWidth + 40) ? wide + 'px' : '';
+        const bar = frame.contentWindow.innerHeight - doc.documentElement.clientHeight; // a sideways scrollbar, if any
+        // Measure the content, not the body: the body is at least as tall as
+        // the frame, so measuring it would never let the frame shrink.
+        let bottom = 0;
+        for (const el of doc.body.children) bottom = Math.max(bottom, el.getBoundingClientRect().bottom);
+        const pad = parseFloat(frame.contentWindow.getComputedStyle(doc.body).paddingBottom) || 0;
+        const h = bottom ? bottom + doc.documentElement.scrollTop + pad : doc.body.scrollHeight;
+        frame.style.height = Math.max(min, Math.ceil(h) + bar) + 'px';
+      };
       fit();
       const RO = frame.contentWindow && frame.contentWindow.ResizeObserver;
       if (RO) new RO(fit).observe(doc.body);
